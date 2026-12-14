@@ -1,0 +1,131 @@
+\documentclass[12pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[slovene]{babel}
+\usepackage{graphicx}
+\usepackage{geometry}
+\usepackage{float}
+
+\geometry{margin=2.5cm}
+
+\title{Dokumentacija spletne strani Taj Bar}
+\author{Martin Tuk, Jan Lesjak, Maša Marinšek}
+\date{December 2026}
+
+\begin{document}
+
+\maketitle
+
+\section{Opis spletne strani}
+
+Izdelali smo spletno stran za gostinski lokal Taj Bar 
+v Velenju. Namen spletne strani je predstavitev lokala,
+njegove ponudbe, cenika, kontaktnih podatkov in lokacije.
+
+Spletna stran vsebuje tri podstrani: Domov, Ponudba
+in Kontakt.
+
+\section{Tehnična dokumentacija}
+
+\subsection{Struktura projekta}
+
+\begin{itemize}
+    \item \texttt{index.html} -- začetna stran.
+    \item \texttt{ponudba.html} -- ponudba in cenik.
+    \item \texttt{kontakt.html} -- kontaktni podatki in lokacija.
+    \item \texttt{style.css} -- oblikovanje spletne strani.
+    \item \texttt{slike/} -- fotografije in posnetki zaslona.
+    \item \texttt{.github/workflows/} -- samodejna objava strani.
+    \item \texttt{.gitignore} -- izključitev nepotrebnih datotek.
+    \item \texttt{README.md} -- informacije o projektu.
+    \item \texttt{FUNKCIONALNOSTI.md} -- seznam funkcionalnosti.
+    \item \texttt{Pregled obstoječih rešitev/} -- analiza rešitev.
+    \item \texttt{dokumentacija.tex} -- dokumentacija projekta.
+\end{itemize}
+
+\subsection{Opis in povezovanje strani}
+
+Začetna stran vsebuje opis lokala in fotografije.
+Stran Ponudba vsebuje cenik toplih, alkoholnih in
+brezalkoholnih pijač. Kontaktna stran vsebuje kontaktne
+podatke, odpiralni čas in zemljevid.
+
+Vse tri strani so med seboj povezane z navigacijskimi
+povezavami v glavi strani in uporabljajo skupno
+datoteko \texttt{style.css}.
+
+\subsection{Uporabljene tehnologije in orodja}
+
+\begin{itemize}
+    \item HTML -- struktura in vsebina spletne strani.
+    \item CSS -- oblikovanje spletne strani.
+    \item Git -- nadzor različic.
+    \item GitHub -- shranjevanje projekta in skupinsko delo.
+    \item GitHub Pages -- gostovanje spletne strani.
+    \item GitHub Actions -- samodejna objava.
+    \item Visual Studio -- urejanje datotek.
+    \item Google Maps -- prikaz lokacije.
+    \item LaTeX -- izdelava dokumentacije.
+\end{itemize}
+
+\subsection{Prenos in lokalni zagon}
+
+Na GitHubu kopiramo HTTPS povezavo repozitorija
+in v terminalu izvedemo naslednje ukaze:
+
+\begin{verbatim}
+git clone <URL-repozitorija>
+cd GostilnaKIDS
+git switch main
+\end{verbatim}
+
+Nato datoteko \texttt{index.html} odpremo v spletnem
+brskalniku. Za prikaz zemljevida potrebujemo
+internetno povezavo.
+
+\section{Navodila za uporabo}
+
+Obiskovalec se med stranmi premika z navigacijskimi
+gumbi DOMOV, PONUDBA in KONTAKT.
+
+\subsection{Domov}
+
+Na začetni strani si obiskovalec lahko prebere opis
+lokala in ogleda fotografije, kot prikazuje
+slika~\ref{fig:domov}.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{slike1/domov.png}
+    \caption{Začetna stran}
+    \label{fig:domov}
+\end{figure}
+
+\subsection{Ponudba}
+
+S klikom na PONUDBA obiskovalec dostopa do cenika,
+kjer lahko pregleda ponudbo in cene pijač
+(slika~\ref{fig:ponudba}).
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{slike1/ponudba.png}
+    \caption{Ponudba in cenik}
+    \label{fig:ponudba}
+\end{figure}
+
+\subsection{Kontakt}
+
+S klikom na KONTAKT obiskovalec dostopa do telefonske
+številke, elektronskega naslova, odpiralnega časa
+in zemljevida lokala (slika~\ref{fig:kontakt}).
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{slike1/kontakt.png}
+    \caption{Kontakt in lokacija}
+    \label{fig:kontakt}
+\end{figure}
+
+\end{document}
