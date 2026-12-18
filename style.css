@@ -23,7 +23,7 @@ nav {
     gap: 15px;
 }
 
-a {
+nav a {
     background-color: #B38B59;
     color: white;
     padding: 12px 20px;
@@ -31,7 +31,7 @@ a {
     border-radius: 5px;
 }
 
-a:hover {
+nav a:hover {
     background-color: #80603D;
 }
 
@@ -128,4 +128,16 @@ iframe {
     border-radius: 8px;
     margin-top: 20px;
     display: block;
+}
+
+#topli:checked ~ section:not(.topli) {
+    display: none;
+}
+
+#alkoholne:checked ~ section:not(.alkoholne) {
+    display: none;
+}
+
+#brezalkoholne:checked ~ section:not(.brezalkoholne) {
+    display: none;
 }

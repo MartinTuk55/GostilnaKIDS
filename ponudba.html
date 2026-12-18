@@ -8,78 +8,105 @@
 <body>
     <header>
         <h2>TAJ BAR</h2>
+
         <nav>
             <a href="index.html">DOMOV</a>
             <a href="ponudba.html">PONUDBA</a>
             <a href="kontakt.html">KONTAKT</a>
         </nav>
     </header>
+
     <main>
         <h1>Ponudba in cenik</h1>
+
         <div>
-            <h2>Topli napitki</h2>
-            <table>
-                <tr>
-                    <th>Pijače</th>
-                    <th>Cena</th>
-                </tr>
-                <tr>
-                    <td>Espresso</td>
-                    <td>2,00 €</td>
-                </tr>
-                <tr>
-                    <td>Kava z mlekom</td>
-                    <td>2,00 €</td>
-                </tr>
-                <tr>
-                    <td>Cappuccino</td>
-                    <td>2,00 €</td>
-                </tr>
-                <tr>
-                    <td>Čaj</td>
-                    <td>2,00 €</td>
-                </tr>
-            </table>
-            <h2>Alkoholne pijače</h2>
-            <table>
-                <tr>
-                    <th>Pijača</th>
-                    <th>Cena</th>
-                </tr>
-                <tr>
-                    <td>Laško</td>
-                    <td>3,00 €</td>
-                </tr>
-                <tr>
-                    <td>Union</td>
-                    <td>3,00    €</td>
-                </tr>
-                <tr>
-                    <td>Belo vino</td>
-                    <td>3,00 €</td>
-                </tr>
-            </table>
-            <h2>Brezalkoholne pijače</h2>
-            <table>
-                <tr>
-                    <th>Pijača</th>
-                    <th>Cena</th>
-                </tr>
-                <tr>
-                    <td>Coca-Cola</td>
-                    <td>2,50 €</td>
-                </tr>
-                <tr>
-                    <td>Fanta</td>
-                    <td>2,50 €</td>
-                </tr>
-                <tr>
-                    <td>Ledeni čaj</td>
-                    <td>2,50 €</td>
-                </tr>
-            </table>
+            <input type="radio" name="filter" id="vse" checked>
+            <label for="vse">Vse pijače</label>
+
+            <input type="radio" name="filter" id="topli">
+            <label for="topli">Topli napitki</label>
+
+            <input type="radio" name="filter" id="alkoholne">
+            <label for="alkoholne">Alkoholne pijače</label>
+
+            <input type="radio" name="filter" id="brezalkoholne">
+            <label for="brezalkoholne">Brezalkoholne pijače</label>
+
+            <section class="topli">
+                <h2>Topli napitki</h2>
+
+                <table>
+                    <tr>
+                        <th>Pijača</th>
+                        <th>Cena</th>
+                    </tr>
+                    <tr>
+                        <td>Espresso</td>
+                        <td>2,00 €</td>
+                    </tr>
+                    <tr>
+                        <td>Kava z mlekom</td>
+                        <td>2,00 €</td>
+                    </tr>
+                    <tr>
+                        <td>Cappuccino</td>
+                        <td>2,00 €</td>
+                    </tr>
+                    <tr>
+                        <td>Čaj</td>
+                        <td>2,00 €</td>
+                    </tr>
+                </table>
+            </section>
+
+            <section class="alkoholne">
+                <h2>Alkoholne pijače</h2>
+
+                <table>
+                    <tr>
+                        <th>Pijača</th>
+                        <th>Cena</th>
+                    </tr>
+                    <tr>
+                        <td>Laško</td>
+                        <td>3,00 €</td>
+                    </tr>
+                    <tr>
+                        <td>Union</td>
+                        <td>3,00 €</td>
+                    </tr>
+                    <tr>
+                        <td>Belo vino</td>
+                        <td>3,00 €</td>
+                    </tr>
+                </table>
+            </section>
+
+            <section class="brezalkoholne">
+                <h2>Brezalkoholne pijače</h2>
+
+                <table>
+                    <tr>
+                        <th>Pijača</th>
+                        <th>Cena</th>
+                    </tr>
+                    <tr>
+                        <td>Coca-Cola</td>
+                        <td>2,50 €</td>
+                    </tr>
+                    <tr>
+                        <td>Fanta</td>
+                        <td>2,50 €</td>
+                    </tr>
+                    <tr>
+                        <td>Ledeni čaj</td>
+                        <td>2,50 €</td>
+                    </tr>
+                </table>
+            </section>
         </div>
     </main>
+
     <footer>
         <p>Taj Bar - Sabina Marinšek s. p.</p>
     </footer>
